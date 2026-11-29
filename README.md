@@ -15,6 +15,8 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Deutsch | 1.0 | `Papirus-lang-de-1.0.apk` |
 | Беларуская | 1.0 | `Papirus-lang-be-1.0.apk` |
 
+New languages will be added to this release.
+
 SHA-256 of every file is listed in `languages.json` in the same release.
 
 ## Requirements

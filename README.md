@@ -14,7 +14,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 |---|---|---|
 | Albanian · Shqip | 1.0 | `Papirus-lang-sq-1.0.apk` |
 | Basque · Euskara | 1.0 | `Papirus-lang-eu-1.0.apk` |
-| Belarusian · Беларуская | 1.0 | `Papirus-lang-be-1.0.apk` |
+| Belarusian · Беларуская | 1.1 | `Papirus-lang-be-1.1.apk` |
 | Bosnian · Bosanski | 1.0 | `Papirus-lang-bs-1.0.apk` |
 | Bulgarian · Български | 1.0 | `Papirus-lang-bg-1.0.apk` |
 | Catalan · Català | 1.0 | `Papirus-lang-ca-1.0.apk` |
@@ -25,7 +25,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Estonian · Eesti | 1.0 | `Papirus-lang-et-1.0.apk` |
 | French · Français | 1.0 | `Papirus-lang-fr-1.0.apk` |
 | Galician · Galego | 1.0 | `Papirus-lang-gl-1.0.apk` |
-| German · Deutsch | 1.0 | `Papirus-lang-de-1.0.apk` |
+| German · Deutsch | 1.1 | `Papirus-lang-de-1.1.apk` |
 | Greek · Ελληνικά | 1.0 | `Papirus-lang-el-1.0.apk` |
 | Hungarian · Magyar | 1.0 | `Papirus-lang-hu-1.0.apk` |
 | Icelandic · Íslenska | 1.0 | `Papirus-lang-is-1.0.apk` |
@@ -43,6 +43,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Slovenian · Slovenščina | 1.0 | `Papirus-lang-sl-1.0.apk` |
 | Spanish · Español | 1.0 | `Papirus-lang-es-1.0.apk` |
 | Swedish · Svenska | 1.0 | `Papirus-lang-sv-1.0.apk` |
+| Turkish · Türkçe | 1.0 | `Papirus-lang-tr-1.0.apk` |
 
 New languages will be added to this release.
 
@@ -50,9 +51,11 @@ SHA-256 of every file is listed in `languages.json` in the same release.
 
 ## Requirements
 
-Papyrus 5.0 or newer.
+Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer.
 
 ## Install
+
+From Papyrus 6.0 a language is downloaded right from the program: Layout → Languages and letter order → Download languages. By hand:
 
 1. Install the APK of your language. It has no icon in the app list.
 2. The language appears among the input languages of Papyrus by itself.

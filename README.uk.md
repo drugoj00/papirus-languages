@@ -12,8 +12,37 @@
 
 | Мова | Версія | Файл |
 |---|---|---|
-| Deutsch | 1.0 | `Papirus-lang-de-1.0.apk` |
-| Беларуская | 1.0 | `Papirus-lang-be-1.0.apk` |
+| Албанська · Shqip | 1.0 | `Papirus-lang-sq-1.0.apk` |
+| Баскська · Euskara | 1.0 | `Papirus-lang-eu-1.0.apk` |
+| Білоруська · Беларуская | 1.0 | `Papirus-lang-be-1.0.apk` |
+| Болгарська · Български | 1.0 | `Papirus-lang-bg-1.0.apk` |
+| Боснійська · Bosanski | 1.0 | `Papirus-lang-bs-1.0.apk` |
+| Галісійська · Galego | 1.0 | `Papirus-lang-gl-1.0.apk` |
+| Грецька · Ελληνικά | 1.0 | `Papirus-lang-el-1.0.apk` |
+| Данська · Dansk | 1.0 | `Papirus-lang-da-1.0.apk` |
+| Естонська · Eesti | 1.0 | `Papirus-lang-et-1.0.apk` |
+| Індонезійська · Bahasa Indonesia | 1.0 | `Papirus-lang-id-1.0.apk` |
+| Ісландська · Íslenska | 1.0 | `Papirus-lang-is-1.0.apk` |
+| Іспанська · Español | 1.0 | `Papirus-lang-es-1.0.apk` |
+| Італійська · Italiano | 1.0 | `Papirus-lang-it-1.0.apk` |
+| Каталонська · Català | 1.0 | `Papirus-lang-ca-1.0.apk` |
+| Латиська · Latviešu | 1.0 | `Papirus-lang-lv-1.0.apk` |
+| Литовська · Lietuvių | 1.0 | `Papirus-lang-lt-1.0.apk` |
+| Македонська · Македонски | 1.0 | `Papirus-lang-mk-1.0.apk` |
+| Нідерландська · Nederlands | 1.0 | `Papirus-lang-nl-1.0.apk` |
+| Німецька · Deutsch | 1.0 | `Papirus-lang-de-1.0.apk` |
+| Норвезька · Norsk | 1.0 | `Papirus-lang-no-1.0.apk` |
+| Польська · Polski | 1.0 | `Papirus-lang-pl-1.0.apk` |
+| Португальська (бразильська) · Português | 1.0 | `Papirus-lang-pt-1.0.apk` |
+| Румунська · Română | 1.0 | `Papirus-lang-ro-1.0.apk` |
+| Сербська (латиницею) · Srpski | 1.0 | `Papirus-lang-sr-1.0.apk` |
+| Словацька · Slovenčina | 1.0 | `Papirus-lang-sk-1.0.apk` |
+| Словенська · Slovenščina | 1.0 | `Papirus-lang-sl-1.0.apk` |
+| Угорська · Magyar | 1.0 | `Papirus-lang-hu-1.0.apk` |
+| Французька · Français | 1.0 | `Papirus-lang-fr-1.0.apk` |
+| Хорватська · Hrvatski | 1.0 | `Papirus-lang-hr-1.0.apk` |
+| Чеська · Čeština | 1.0 | `Papirus-lang-cs-1.0.apk` |
+| Шведська · Svenska | 1.0 | `Papirus-lang-sv-1.0.apk` |
 
 Нові мови додаватимуться в цей самий випуск.
 
@@ -29,7 +58,7 @@ SHA-256 кожного файлу записана в `languages.json` того 
 2. Мова сама з'явиться серед мов введення Папіруса.
 3. Щоб перекласти нею налаштування: Розкладка → Мови та порядок літер → Мова інтерфейсу.
 
-Прибрати мову: видаліть її в налаштуваннях програм Android (Papyrus: Deutsch або Папірус: Беларуская).
+Прибрати мову: видаліть її в налаштуваннях програм Android (Papyrus: і назва мови).
 
 ## Оновлення
 
@@ -52,6 +81,13 @@ SHA-256 кожного файлу записана в `languages.json` того 
 - білоруська Вікіпедія, CC BY-SA 4.0
 - [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (bel-by_web_2015, bel_newscrawl_2017, bel_news_2020), частоти слів, CC BY
 
-Отримані файли словників поширюються за ліцензією CC BY-SA 4.0.
+**Усі інші мови**
+
+- частоти слів: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0
+- правопис перевірено за словником hunspell цієї мови з [LibreOffice](https://github.com/LibreOffice/dictionaries); баскська та македонська з [wooorm/dictionaries](https://github.com/wooorm/dictionaries)
+- автори та текст ліцензії кожного словника лежать усередині його APK: `assets/papirus/LICENSES.txt`
+- де в перевірку правопису додано основи слів із самого словника (мови з малою кількістю субтитрів), на них діє ліцензія цього словника
+
+Отримані файли словників німецької та білоруської поширюються за ліцензією CC BY-SA 4.0.
 
 Носії мови переклади не перевіряли. Про помилки та про те, які мови додати, напишіть в Issues.

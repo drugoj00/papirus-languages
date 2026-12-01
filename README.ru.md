@@ -13,6 +13,7 @@
 | Язык | Версия | Файл |
 |---|---|---|
 | Албанский · Shqip | 1.0 | `Papirus-lang-sq-1.0.apk` |
+| Арабский · العربية | 1.0 | `Papirus-lang-ar-1.0.apk` |
 | Баскский · Euskara | 1.0 | `Papirus-lang-eu-1.0.apk` |
 | Белорусский · Беларуская | 1.1 | `Papirus-lang-be-1.1.apk` |
 | Болгарский · Български | 1.0 | `Papirus-lang-bg-1.0.apk` |
@@ -21,6 +22,7 @@
 | Галисийский · Galego | 1.0 | `Papirus-lang-gl-1.0.apk` |
 | Греческий · Ελληνικά | 1.0 | `Papirus-lang-el-1.0.apk` |
 | Датский · Dansk | 1.0 | `Papirus-lang-da-1.0.apk` |
+| Иврит · עברית | 1.0 | `Papirus-lang-he-1.0.apk` |
 | Индонезийский · Bahasa Indonesia | 1.0 | `Papirus-lang-id-1.0.apk` |
 | Исландский · Íslenska | 1.0 | `Papirus-lang-is-1.0.apk` |
 | Испанский · Español | 1.0 | `Papirus-lang-es-1.0.apk` |

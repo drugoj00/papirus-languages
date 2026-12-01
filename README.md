@@ -13,6 +13,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Language | Version | File |
 |---|---|---|
 | Albanian · Shqip | 1.0 | `Papirus-lang-sq-1.0.apk` |
+| Arabic · العربية | 1.0 | `Papirus-lang-ar-1.0.apk` |
 | Basque · Euskara | 1.0 | `Papirus-lang-eu-1.0.apk` |
 | Belarusian · Беларуская | 1.1 | `Papirus-lang-be-1.1.apk` |
 | Bosnian · Bosanski | 1.0 | `Papirus-lang-bs-1.0.apk` |
@@ -27,6 +28,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Galician · Galego | 1.0 | `Papirus-lang-gl-1.0.apk` |
 | German · Deutsch | 1.1 | `Papirus-lang-de-1.1.apk` |
 | Greek · Ελληνικά | 1.0 | `Papirus-lang-el-1.0.apk` |
+| Hebrew · עברית | 1.0 | `Papirus-lang-he-1.0.apk` |
 | Hungarian · Magyar | 1.0 | `Papirus-lang-hu-1.0.apk` |
 | Icelandic · Íslenska | 1.0 | `Papirus-lang-is-1.0.apk` |
 | Indonesian · Bahasa Indonesia | 1.0 | `Papirus-lang-id-1.0.apk` |

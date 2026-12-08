@@ -21,6 +21,7 @@
 | Венгерский · Magyar | 1.3 | `Papirus-lang-hu-1.3.apk` |
 | Галисийский · Galego | 1.3 | `Papirus-lang-gl-1.3.apk` |
 | Греческий · Ελληνικά | 1.3 | `Papirus-lang-el-1.3.apk` |
+| Грузинский · ქართული | 1.0 | `Papirus-lang-ka-1.0.apk` |
 | Датский · Dansk | 1.3 | `Papirus-lang-da-1.3.apk` |
 | Иврит · עברית | 1.3 | `Papirus-lang-he-1.3.apk` |
 | Индонезийский · Bahasa Indonesia | 1.3 | `Papirus-lang-id-1.3.apk` |
@@ -28,6 +29,7 @@
 | Испанский · Español | 1.3 | `Papirus-lang-es-1.3.apk` |
 | Итальянский · Italiano | 1.3 | `Papirus-lang-it-1.3.apk` |
 | Каталанский · Català | 1.3 | `Papirus-lang-ca-1.3.apk` |
+| Корейский · 한국어 | 1.0 | `Papirus-lang-ko-1.0.apk` |
 | Латышский · Latviešu | 1.3 | `Papirus-lang-lv-1.3.apk` |
 | Литовский · Lietuvių | 1.3 | `Papirus-lang-lt-1.3.apk` |
 | Македонский · Македонски | 1.3 | `Papirus-lang-mk-1.3.apk` |
@@ -53,7 +55,7 @@ SHA-256 каждого файла записана в `languages.json` того 
 
 ## Требования
 
-Папирус 5.0 или новее. Турецкому нужен Папирус 6.0 или новее.
+Папирус 5.0 или новее. Турецкому нужен Папирус 6.0 или новее. Грузинскому и корейскому нужен Папирус 11.0 или новее.
 
 ## Установка
 
@@ -85,6 +87,15 @@ SHA-256 каждого файла записана в `languages.json` того 
 - словарь be_BY из LibreOffice (А. Булойчык, У. Кошчанка, bnkorpus.info), CC BY-SA 4.0 / LGPLv3
 - белорусская Википедия, CC BY-SA 4.0
 - [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (bel-by_web_2015, bel_newscrawl_2017, bel_news_2020), частоты слов, CC BY
+
+**ქართული**
+
+- частоты слов: [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (kat-ge_web_2019_1M), CC BY 4.0
+- правописание проверено по словарю hunspell из [wooorm/dictionaries](https://github.com/wooorm/dictionaries), его лицензия внутри APK
+
+**한국어**
+
+- частоты слов: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0
 
 **Все остальные языки**
 

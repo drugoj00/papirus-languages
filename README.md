@@ -26,6 +26,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Estonian · Eesti | 1.3 | `Papirus-lang-et-1.3.apk` |
 | French · Français | 1.3 | `Papirus-lang-fr-1.3.apk` |
 | Galician · Galego | 1.3 | `Papirus-lang-gl-1.3.apk` |
+| Georgian · ქართული | 1.0 | `Papirus-lang-ka-1.0.apk` |
 | German · Deutsch | 1.4 | `Papirus-lang-de-1.4.apk` |
 | Greek · Ελληνικά | 1.3 | `Papirus-lang-el-1.3.apk` |
 | Hebrew · עברית | 1.3 | `Papirus-lang-he-1.3.apk` |
@@ -33,6 +34,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Icelandic · Íslenska | 1.3 | `Papirus-lang-is-1.3.apk` |
 | Indonesian · Bahasa Indonesia | 1.3 | `Papirus-lang-id-1.3.apk` |
 | Italian · Italiano | 1.3 | `Papirus-lang-it-1.3.apk` |
+| Korean · 한국어 | 1.0 | `Papirus-lang-ko-1.0.apk` |
 | Latvian · Latviešu | 1.3 | `Papirus-lang-lv-1.3.apk` |
 | Lithuanian · Lietuvių | 1.3 | `Papirus-lang-lt-1.3.apk` |
 | Macedonian · Македонски | 1.3 | `Papirus-lang-mk-1.3.apk` |
@@ -53,7 +55,7 @@ SHA-256 of every file is listed in `languages.json` in the same release.
 
 ## Requirements
 
-Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer.
+Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer. Georgian and Korean need Papyrus 11.0 or newer.
 
 ## Install
 
@@ -85,6 +87,15 @@ The word lists were filtered, merged and trimmed for the keyboard.
 - be_BY dictionary from LibreOffice (A. Bułojčyk, U. Koščanka, bnkorpus.info), CC BY-SA 4.0 / LGPLv3
 - Belarusian Wikipedia, CC BY-SA 4.0
 - [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (bel-by_web_2015, bel_newscrawl_2017, bel_news_2020), word frequencies, CC BY
+
+**ქართული**
+
+- Word frequencies: [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (kat-ge_web_2019_1M), CC BY 4.0
+- Spelling is checked with the hunspell dictionary from [wooorm/dictionaries](https://github.com/wooorm/dictionaries), its licence is inside the APK
+
+**한국어**
+
+- Word frequencies: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0
 
 **All other languages**
 

@@ -19,6 +19,7 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 | Bosnian · Bosanski | 1.3 | `Papirus-lang-bs-1.3.apk` |
 | Bulgarian · Български | 1.3 | `Papirus-lang-bg-1.3.apk` |
 | Catalan · Català | 1.3 | `Papirus-lang-ca-1.3.apk` |
+| Chinese (Taiwan) · 繁體中文 (注音) | 1.0 | `Papirus-lang-zh-1.0.apk` |
 | Croatian · Hrvatski | 1.3 | `Papirus-lang-hr-1.3.apk` |
 | Czech · Čeština | 1.3 | `Papirus-lang-cs-1.3.apk` |
 | Danish · Dansk | 1.3 | `Papirus-lang-da-1.3.apk` |
@@ -55,7 +56,7 @@ SHA-256 of every file is listed in `languages.json` in the same release.
 
 ## Requirements
 
-Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer. Georgian and Korean need Papyrus 11.0 or newer.
+Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer. Georgian and Korean need Papyrus 11.0 or newer. Chinese needs Papyrus 13.0 or newer.
 
 ## Install
 
@@ -87,6 +88,11 @@ The word lists were filtered, merged and trimmed for the keyboard.
 - be_BY dictionary from LibreOffice (A. Bułojčyk, U. Koščanka, bnkorpus.info), CC BY-SA 4.0 / LGPLv3
 - Belarusian Wikipedia, CC BY-SA 4.0
 - [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (bel-by_web_2015, bel_newscrawl_2017, bel_news_2020), word frequencies, CC BY
+
+**繁體中文**
+
+- Words and readings: [CC-CEDICT](https://cc-cedict.org), CC BY-SA 4.0
+- Word frequencies: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0
 
 **ქართული**
 

@@ -29,6 +29,7 @@
 | Испанский · Español | 1.3 | `Papirus-lang-es-1.3.apk` |
 | Итальянский · Italiano | 1.3 | `Papirus-lang-it-1.3.apk` |
 | Каталанский · Català | 1.3 | `Papirus-lang-ca-1.3.apk` |
+| Китайский (Тайвань) · 繁體中文 (注音) | 1.0 | `Papirus-lang-zh-1.0.apk` |
 | Корейский · 한국어 | 1.0 | `Papirus-lang-ko-1.0.apk` |
 | Латышский · Latviešu | 1.3 | `Papirus-lang-lv-1.3.apk` |
 | Литовский · Lietuvių | 1.3 | `Papirus-lang-lt-1.3.apk` |
@@ -55,7 +56,7 @@ SHA-256 каждого файла записана в `languages.json` того 
 
 ## Требования
 
-Папирус 5.0 или новее. Турецкому нужен Папирус 6.0 или новее. Грузинскому и корейскому нужен Папирус 11.0 или новее.
+Папирус 5.0 или новее. Турецкому нужен Папирус 6.0 или новее. Грузинскому и корейскому нужен Папирус 11.0 или новее. Китайскому нужен Папирус 13.0 или новее.
 
 ## Установка
 
@@ -87,6 +88,11 @@ SHA-256 каждого файла записана в `languages.json` того 
 - словарь be_BY из LibreOffice (А. Булойчык, У. Кошчанка, bnkorpus.info), CC BY-SA 4.0 / LGPLv3
 - белорусская Википедия, CC BY-SA 4.0
 - [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de) (bel-by_web_2015, bel_newscrawl_2017, bel_news_2020), частоты слов, CC BY
+
+**繁體中文**
+
+- слова и чтения: [CC-CEDICT](https://cc-cedict.org), CC BY-SA 4.0
+- частоты слов: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0
 
 **ქართული**
 

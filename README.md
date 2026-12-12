@@ -12,43 +12,43 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 
 | Language | Version | File |
 |---|---|---|
-| Albanian · Shqip | 1.4 | `Papirus-lang-sq-1.4.apk` |
-| Arabic · العربية | 1.4 | `Papirus-lang-ar-1.4.apk` |
-| Basque · Euskara | 1.4 | `Papirus-lang-eu-1.4.apk` |
-| Belarusian · Беларуская | 1.5 | `Papirus-lang-be-1.5.apk` |
-| Bosnian · Bosanski | 1.4 | `Papirus-lang-bs-1.4.apk` |
-| Bulgarian · Български | 1.4 | `Papirus-lang-bg-1.4.apk` |
-| Catalan · Català | 1.4 | `Papirus-lang-ca-1.4.apk` |
-| Chinese (Taiwan) · 繁體中文 (注音) | 1.1 | `Papirus-lang-zh-1.1.apk` |
-| Croatian · Hrvatski | 1.4 | `Papirus-lang-hr-1.4.apk` |
-| Czech · Čeština | 1.4 | `Papirus-lang-cs-1.4.apk` |
-| Danish · Dansk | 1.4 | `Papirus-lang-da-1.4.apk` |
-| Dutch · Nederlands | 1.4 | `Papirus-lang-nl-1.4.apk` |
-| Estonian · Eesti | 1.4 | `Papirus-lang-et-1.4.apk` |
-| French · Français | 1.4 | `Papirus-lang-fr-1.4.apk` |
-| Galician · Galego | 1.4 | `Papirus-lang-gl-1.4.apk` |
-| Georgian · ქართული | 1.1 | `Papirus-lang-ka-1.1.apk` |
-| German · Deutsch | 1.5 | `Papirus-lang-de-1.5.apk` |
-| Greek · Ελληνικά | 1.4 | `Papirus-lang-el-1.4.apk` |
-| Hebrew · עברית | 1.4 | `Papirus-lang-he-1.4.apk` |
-| Hungarian · Magyar | 1.4 | `Papirus-lang-hu-1.4.apk` |
-| Icelandic · Íslenska | 1.4 | `Papirus-lang-is-1.4.apk` |
-| Indonesian · Bahasa Indonesia | 1.4 | `Papirus-lang-id-1.4.apk` |
-| Italian · Italiano | 1.4 | `Papirus-lang-it-1.4.apk` |
-| Korean · 한국어 | 1.1 | `Papirus-lang-ko-1.1.apk` |
-| Latvian · Latviešu | 1.4 | `Papirus-lang-lv-1.4.apk` |
-| Lithuanian · Lietuvių | 1.4 | `Papirus-lang-lt-1.4.apk` |
-| Macedonian · Македонски | 1.4 | `Papirus-lang-mk-1.4.apk` |
-| Norwegian · Norsk | 1.4 | `Papirus-lang-no-1.4.apk` |
-| Polish · Polski | 1.4 | `Papirus-lang-pl-1.4.apk` |
-| Portuguese (Brazil) · Português | 1.4 | `Papirus-lang-pt-1.4.apk` |
-| Romanian · Română | 1.4 | `Papirus-lang-ro-1.4.apk` |
-| Serbian (Latin) · Srpski | 1.4 | `Papirus-lang-sr-1.4.apk` |
-| Slovak · Slovenčina | 1.4 | `Papirus-lang-sk-1.4.apk` |
-| Slovenian · Slovenščina | 1.4 | `Papirus-lang-sl-1.4.apk` |
-| Spanish · Español | 1.4 | `Papirus-lang-es-1.4.apk` |
-| Swedish · Svenska | 1.4 | `Papirus-lang-sv-1.4.apk` |
-| Turkish · Türkçe | 1.4 | `Papirus-lang-tr-1.4.apk` |
+| Albanian · Shqip | 1.5 | `Papirus-lang-sq-1.5.apk` |
+| Arabic · العربية | 1.5 | `Papirus-lang-ar-1.5.apk` |
+| Basque · Euskara | 1.5 | `Papirus-lang-eu-1.5.apk` |
+| Belarusian · Беларуская | 1.6 | `Papirus-lang-be-1.6.apk` |
+| Bosnian · Bosanski | 1.5 | `Papirus-lang-bs-1.5.apk` |
+| Bulgarian · Български | 1.5 | `Papirus-lang-bg-1.5.apk` |
+| Catalan · Català | 1.5 | `Papirus-lang-ca-1.5.apk` |
+| Chinese (Taiwan) · 繁體中文 (注音) | 1.2 | `Papirus-lang-zh-1.2.apk` |
+| Croatian · Hrvatski | 1.5 | `Papirus-lang-hr-1.5.apk` |
+| Czech · Čeština | 1.5 | `Papirus-lang-cs-1.5.apk` |
+| Danish · Dansk | 1.5 | `Papirus-lang-da-1.5.apk` |
+| Dutch · Nederlands | 1.5 | `Papirus-lang-nl-1.5.apk` |
+| Estonian · Eesti | 1.5 | `Papirus-lang-et-1.5.apk` |
+| French · Français | 1.5 | `Papirus-lang-fr-1.5.apk` |
+| Galician · Galego | 1.5 | `Papirus-lang-gl-1.5.apk` |
+| Georgian · ქართული | 1.2 | `Papirus-lang-ka-1.2.apk` |
+| German · Deutsch | 1.6 | `Papirus-lang-de-1.6.apk` |
+| Greek · Ελληνικά | 1.5 | `Papirus-lang-el-1.5.apk` |
+| Hebrew · עברית | 1.5 | `Papirus-lang-he-1.5.apk` |
+| Hungarian · Magyar | 1.5 | `Papirus-lang-hu-1.5.apk` |
+| Icelandic · Íslenska | 1.5 | `Papirus-lang-is-1.5.apk` |
+| Indonesian · Bahasa Indonesia | 1.5 | `Papirus-lang-id-1.5.apk` |
+| Italian · Italiano | 1.5 | `Papirus-lang-it-1.5.apk` |
+| Korean · 한국어 | 1.2 | `Papirus-lang-ko-1.2.apk` |
+| Latvian · Latviešu | 1.5 | `Papirus-lang-lv-1.5.apk` |
+| Lithuanian · Lietuvių | 1.5 | `Papirus-lang-lt-1.5.apk` |
+| Macedonian · Македонски | 1.5 | `Papirus-lang-mk-1.5.apk` |
+| Norwegian · Norsk | 1.5 | `Papirus-lang-no-1.5.apk` |
+| Polish · Polski | 1.5 | `Papirus-lang-pl-1.5.apk` |
+| Portuguese (Brazil) · Português | 1.5 | `Papirus-lang-pt-1.5.apk` |
+| Romanian · Română | 1.5 | `Papirus-lang-ro-1.5.apk` |
+| Serbian (Latin) · Srpski | 1.5 | `Papirus-lang-sr-1.5.apk` |
+| Slovak · Slovenčina | 1.5 | `Papirus-lang-sk-1.5.apk` |
+| Slovenian · Slovenščina | 1.5 | `Papirus-lang-sl-1.5.apk` |
+| Spanish · Español | 1.5 | `Papirus-lang-es-1.5.apk` |
+| Swedish · Svenska | 1.5 | `Papirus-lang-sv-1.5.apk` |
+| Turkish · Türkçe | 1.5 | `Papirus-lang-tr-1.5.apk` |
 
 New languages will be added to this release.
 
@@ -60,17 +60,17 @@ Papyrus 5.0 or newer. Turkish needs Papyrus 6.0 or newer. Georgian and Korean ne
 
 ## Install
 
-From Papyrus 6.0 a language is downloaded right from the program: Layout → Languages and letter order → Download languages. By hand:
+From Papyrus 6.0 a language is downloaded right from the program: Layout → Languages and letter order → Download languages. From Papyrus 16.0 it goes inside the keyboard with no installation and is removed in the same window. By hand:
 
 1. Install the APK of your language. It has no icon in the app list.
 2. The language appears among the input languages of Papyrus by itself.
 3. To switch the settings to this language: Layout → Languages and letter order → Interface language.
 
-To remove a language, uninstall it in the Android app settings (Papyrus: followed by the name of the language).
+A language installed by hand is a separate app: uninstall it in the Android app settings (Papyrus: followed by the name of the language) or with "Remove" in the "Download languages" window.
 
 ## Updates
 
-Papyrus updates installed languages itself: press "Check for language updates". If "Check once a day automatically" is on, the languages are checked together with the program. Android asks you to confirm the install.
+Papyrus updates installed languages itself: press "Check for language updates". If "Check once a day automatically" is on, the languages are checked together with the program. For languages installed as separate apps Android asks you to confirm the install.
 
 Papyrus accepts only language files signed with the same key as the program.
 

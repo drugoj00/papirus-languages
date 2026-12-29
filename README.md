@@ -12,43 +12,43 @@ Extra languages for the [Papyrus keyboard](https://github.com/drugoj00/papirus).
 
 | Language | Version | File |
 |---|---|---|
-| Albanian · Shqip | 1.8 | `Papirus-lang-sq-1.8.apk` |
-| Arabic · العربية | 1.8 | `Papirus-lang-ar-1.8.apk` |
-| Basque · Euskara | 1.8 | `Papirus-lang-eu-1.8.apk` |
-| Belarusian · Беларуская | 1.9 | `Papirus-lang-be-1.9.apk` |
-| Bosnian · Bosanski | 1.8 | `Papirus-lang-bs-1.8.apk` |
-| Bulgarian · Български | 1.8 | `Papirus-lang-bg-1.8.apk` |
-| Catalan · Català | 1.8 | `Papirus-lang-ca-1.8.apk` |
-| Chinese (Taiwan) · 繁體中文 (注音) | 1.5 | `Papirus-lang-zh-1.5.apk` |
-| Croatian · Hrvatski | 1.8 | `Papirus-lang-hr-1.8.apk` |
-| Czech · Čeština | 1.8 | `Papirus-lang-cs-1.8.apk` |
-| Danish · Dansk | 1.8 | `Papirus-lang-da-1.8.apk` |
-| Dutch · Nederlands | 1.8 | `Papirus-lang-nl-1.8.apk` |
-| Estonian · Eesti | 1.8 | `Papirus-lang-et-1.8.apk` |
-| French · Français | 1.8 | `Papirus-lang-fr-1.8.apk` |
-| Galician · Galego | 1.8 | `Papirus-lang-gl-1.8.apk` |
-| Georgian · ქართული | 1.5 | `Papirus-lang-ka-1.5.apk` |
-| German · Deutsch | 1.9 | `Papirus-lang-de-1.9.apk` |
-| Greek · Ελληνικά | 1.8 | `Papirus-lang-el-1.8.apk` |
-| Hebrew · עברית | 1.8 | `Papirus-lang-he-1.8.apk` |
-| Hungarian · Magyar | 1.8 | `Papirus-lang-hu-1.8.apk` |
-| Icelandic · Íslenska | 1.8 | `Papirus-lang-is-1.8.apk` |
-| Indonesian · Bahasa Indonesia | 1.8 | `Papirus-lang-id-1.8.apk` |
-| Italian · Italiano | 1.8 | `Papirus-lang-it-1.8.apk` |
-| Korean · 한국어 | 1.5 | `Papirus-lang-ko-1.5.apk` |
-| Latvian · Latviešu | 1.8 | `Papirus-lang-lv-1.8.apk` |
-| Lithuanian · Lietuvių | 1.8 | `Papirus-lang-lt-1.8.apk` |
-| Macedonian · Македонски | 1.8 | `Papirus-lang-mk-1.8.apk` |
-| Norwegian · Norsk | 1.8 | `Papirus-lang-no-1.8.apk` |
-| Polish · Polski | 1.8 | `Papirus-lang-pl-1.8.apk` |
-| Portuguese (Brazil) · Português | 1.8 | `Papirus-lang-pt-1.8.apk` |
-| Romanian · Română | 1.8 | `Papirus-lang-ro-1.8.apk` |
-| Serbian (Latin) · Srpski | 1.8 | `Papirus-lang-sr-1.8.apk` |
-| Slovak · Slovenčina | 1.8 | `Papirus-lang-sk-1.8.apk` |
-| Slovenian · Slovenščina | 1.8 | `Papirus-lang-sl-1.8.apk` |
-| Spanish · Español | 1.8 | `Papirus-lang-es-1.8.apk` |
-| Swedish · Svenska | 1.8 | `Papirus-lang-sv-1.8.apk` |
-| Turkish · Türkçe | 1.8 | `Papirus-lang-tr-1.8.apk` |
+| Albanian · Shqip | 1.9 | `Papirus-lang-sq-1.9.apk` |
+| Arabic · العربية | 1.9 | `Papirus-lang-ar-1.9.apk` |
+| Basque · Euskara | 1.9 | `Papirus-lang-eu-1.9.apk` |
+| Belarusian · Беларуская | 2.0 | `Papirus-lang-be-2.0.apk` |
+| Bosnian · Bosanski | 1.9 | `Papirus-lang-bs-1.9.apk` |
+| Bulgarian · Български | 1.9 | `Papirus-lang-bg-1.9.apk` |
+| Catalan · Català | 1.9 | `Papirus-lang-ca-1.9.apk` |
+| Chinese (Taiwan) · 繁體中文 (注音) | 1.6 | `Papirus-lang-zh-1.6.apk` |
+| Croatian · Hrvatski | 1.9 | `Papirus-lang-hr-1.9.apk` |
+| Czech · Čeština | 1.9 | `Papirus-lang-cs-1.9.apk` |
+| Danish · Dansk | 1.9 | `Papirus-lang-da-1.9.apk` |
+| Dutch · Nederlands | 1.9 | `Papirus-lang-nl-1.9.apk` |
+| Estonian · Eesti | 1.9 | `Papirus-lang-et-1.9.apk` |
+| French · Français | 1.9 | `Papirus-lang-fr-1.9.apk` |
+| Galician · Galego | 1.9 | `Papirus-lang-gl-1.9.apk` |
+| Georgian · ქართული | 1.6 | `Papirus-lang-ka-1.6.apk` |
+| German · Deutsch | 2.0 | `Papirus-lang-de-2.0.apk` |
+| Greek · Ελληνικά | 1.9 | `Papirus-lang-el-1.9.apk` |
+| Hebrew · עברית | 1.9 | `Papirus-lang-he-1.9.apk` |
+| Hungarian · Magyar | 1.9 | `Papirus-lang-hu-1.9.apk` |
+| Icelandic · Íslenska | 1.9 | `Papirus-lang-is-1.9.apk` |
+| Indonesian · Bahasa Indonesia | 1.9 | `Papirus-lang-id-1.9.apk` |
+| Italian · Italiano | 1.9 | `Papirus-lang-it-1.9.apk` |
+| Korean · 한국어 | 1.6 | `Papirus-lang-ko-1.6.apk` |
+| Latvian · Latviešu | 1.9 | `Papirus-lang-lv-1.9.apk` |
+| Lithuanian · Lietuvių | 1.9 | `Papirus-lang-lt-1.9.apk` |
+| Macedonian · Македонски | 1.9 | `Papirus-lang-mk-1.9.apk` |
+| Norwegian · Norsk | 1.9 | `Papirus-lang-no-1.9.apk` |
+| Polish · Polski | 1.9 | `Papirus-lang-pl-1.9.apk` |
+| Portuguese (Brazil) · Português | 1.9 | `Papirus-lang-pt-1.9.apk` |
+| Romanian · Română | 1.9 | `Papirus-lang-ro-1.9.apk` |
+| Serbian (Latin) · Srpski | 1.9 | `Papirus-lang-sr-1.9.apk` |
+| Slovak · Slovenčina | 1.9 | `Papirus-lang-sk-1.9.apk` |
+| Slovenian · Slovenščina | 1.9 | `Papirus-lang-sl-1.9.apk` |
+| Spanish · Español | 1.9 | `Papirus-lang-es-1.9.apk` |
+| Swedish · Svenska | 1.9 | `Papirus-lang-sv-1.9.apk` |
+| Turkish · Türkçe | 1.9 | `Papirus-lang-tr-1.9.apk` |
 
 New languages will be added to this release.
 

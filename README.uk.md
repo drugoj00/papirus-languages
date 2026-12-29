@@ -12,43 +12,43 @@
 
 | Мова | Версія | Файл |
 |---|---|---|
-| Албанська · Shqip | 1.8 | `Papirus-lang-sq-1.8.apk` |
-| Арабська · العربية | 1.8 | `Papirus-lang-ar-1.8.apk` |
-| Баскська · Euskara | 1.8 | `Papirus-lang-eu-1.8.apk` |
-| Білоруська · Беларуская | 1.9 | `Papirus-lang-be-1.9.apk` |
-| Болгарська · Български | 1.8 | `Papirus-lang-bg-1.8.apk` |
-| Боснійська · Bosanski | 1.8 | `Papirus-lang-bs-1.8.apk` |
-| Галісійська · Galego | 1.8 | `Papirus-lang-gl-1.8.apk` |
-| Грецька · Ελληνικά | 1.8 | `Papirus-lang-el-1.8.apk` |
-| Грузинська · ქართული | 1.5 | `Papirus-lang-ka-1.5.apk` |
-| Данська · Dansk | 1.8 | `Papirus-lang-da-1.8.apk` |
-| Естонська · Eesti | 1.8 | `Papirus-lang-et-1.8.apk` |
-| Іврит · עברית | 1.8 | `Papirus-lang-he-1.8.apk` |
-| Індонезійська · Bahasa Indonesia | 1.8 | `Papirus-lang-id-1.8.apk` |
-| Ісландська · Íslenska | 1.8 | `Papirus-lang-is-1.8.apk` |
-| Іспанська · Español | 1.8 | `Papirus-lang-es-1.8.apk` |
-| Італійська · Italiano | 1.8 | `Papirus-lang-it-1.8.apk` |
-| Каталонська · Català | 1.8 | `Papirus-lang-ca-1.8.apk` |
-| Китайська (Тайвань) · 繁體中文 (注音) | 1.5 | `Papirus-lang-zh-1.5.apk` |
-| Корейська · 한국어 | 1.5 | `Papirus-lang-ko-1.5.apk` |
-| Латиська · Latviešu | 1.8 | `Papirus-lang-lv-1.8.apk` |
-| Литовська · Lietuvių | 1.8 | `Papirus-lang-lt-1.8.apk` |
-| Македонська · Македонски | 1.8 | `Papirus-lang-mk-1.8.apk` |
-| Нідерландська · Nederlands | 1.8 | `Papirus-lang-nl-1.8.apk` |
-| Німецька · Deutsch | 1.9 | `Papirus-lang-de-1.9.apk` |
-| Норвезька · Norsk | 1.8 | `Papirus-lang-no-1.8.apk` |
-| Польська · Polski | 1.8 | `Papirus-lang-pl-1.8.apk` |
-| Португальська (бразильська) · Português | 1.8 | `Papirus-lang-pt-1.8.apk` |
-| Румунська · Română | 1.8 | `Papirus-lang-ro-1.8.apk` |
-| Сербська (латиницею) · Srpski | 1.8 | `Papirus-lang-sr-1.8.apk` |
-| Словацька · Slovenčina | 1.8 | `Papirus-lang-sk-1.8.apk` |
-| Словенська · Slovenščina | 1.8 | `Papirus-lang-sl-1.8.apk` |
-| Турецька · Türkçe | 1.8 | `Papirus-lang-tr-1.8.apk` |
-| Угорська · Magyar | 1.8 | `Papirus-lang-hu-1.8.apk` |
-| Французька · Français | 1.8 | `Papirus-lang-fr-1.8.apk` |
-| Хорватська · Hrvatski | 1.8 | `Papirus-lang-hr-1.8.apk` |
-| Чеська · Čeština | 1.8 | `Papirus-lang-cs-1.8.apk` |
-| Шведська · Svenska | 1.8 | `Papirus-lang-sv-1.8.apk` |
+| Албанська · Shqip | 1.9 | `Papirus-lang-sq-1.9.apk` |
+| Арабська · العربية | 1.9 | `Papirus-lang-ar-1.9.apk` |
+| Баскська · Euskara | 1.9 | `Papirus-lang-eu-1.9.apk` |
+| Білоруська · Беларуская | 2.0 | `Papirus-lang-be-2.0.apk` |
+| Болгарська · Български | 1.9 | `Papirus-lang-bg-1.9.apk` |
+| Боснійська · Bosanski | 1.9 | `Papirus-lang-bs-1.9.apk` |
+| Галісійська · Galego | 1.9 | `Papirus-lang-gl-1.9.apk` |
+| Грецька · Ελληνικά | 1.9 | `Papirus-lang-el-1.9.apk` |
+| Грузинська · ქართული | 1.6 | `Papirus-lang-ka-1.6.apk` |
+| Данська · Dansk | 1.9 | `Papirus-lang-da-1.9.apk` |
+| Естонська · Eesti | 1.9 | `Papirus-lang-et-1.9.apk` |
+| Іврит · עברית | 1.9 | `Papirus-lang-he-1.9.apk` |
+| Індонезійська · Bahasa Indonesia | 1.9 | `Papirus-lang-id-1.9.apk` |
+| Ісландська · Íslenska | 1.9 | `Papirus-lang-is-1.9.apk` |
+| Іспанська · Español | 1.9 | `Papirus-lang-es-1.9.apk` |
+| Італійська · Italiano | 1.9 | `Papirus-lang-it-1.9.apk` |
+| Каталонська · Català | 1.9 | `Papirus-lang-ca-1.9.apk` |
+| Китайська (Тайвань) · 繁體中文 (注音) | 1.6 | `Papirus-lang-zh-1.6.apk` |
+| Корейська · 한국어 | 1.6 | `Papirus-lang-ko-1.6.apk` |
+| Латиська · Latviešu | 1.9 | `Papirus-lang-lv-1.9.apk` |
+| Литовська · Lietuvių | 1.9 | `Papirus-lang-lt-1.9.apk` |
+| Македонська · Македонски | 1.9 | `Papirus-lang-mk-1.9.apk` |
+| Нідерландська · Nederlands | 1.9 | `Papirus-lang-nl-1.9.apk` |
+| Німецька · Deutsch | 2.0 | `Papirus-lang-de-2.0.apk` |
+| Норвезька · Norsk | 1.9 | `Papirus-lang-no-1.9.apk` |
+| Польська · Polski | 1.9 | `Papirus-lang-pl-1.9.apk` |
+| Португальська (бразильська) · Português | 1.9 | `Papirus-lang-pt-1.9.apk` |
+| Румунська · Română | 1.9 | `Papirus-lang-ro-1.9.apk` |
+| Сербська (латиницею) · Srpski | 1.9 | `Papirus-lang-sr-1.9.apk` |
+| Словацька · Slovenčina | 1.9 | `Papirus-lang-sk-1.9.apk` |
+| Словенська · Slovenščina | 1.9 | `Papirus-lang-sl-1.9.apk` |
+| Турецька · Türkçe | 1.9 | `Papirus-lang-tr-1.9.apk` |
+| Угорська · Magyar | 1.9 | `Papirus-lang-hu-1.9.apk` |
+| Французька · Français | 1.9 | `Papirus-lang-fr-1.9.apk` |
+| Хорватська · Hrvatski | 1.9 | `Papirus-lang-hr-1.9.apk` |
+| Чеська · Čeština | 1.9 | `Papirus-lang-cs-1.9.apk` |
+| Шведська · Svenska | 1.9 | `Papirus-lang-sv-1.9.apk` |
 
 Нові мови додаватимуться в цей самий випуск.
 
